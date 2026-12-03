@@ -1,0 +1,6 @@
+{
+  "name": "A Secret Surprise for Pratiksha",
+  "description": "A dreamy, heartfelt interactive birthday keepsake and foodie celebration crafted for Pratiksha.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
